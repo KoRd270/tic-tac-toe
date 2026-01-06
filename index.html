@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Крестики-нолики</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div id = 'start-screen'>
+        <div class="start-content">
+            <h2>Выбери режим игры</h2>
+            <div class ='mode-cards'>
+                <div class="mode-card" data-mode="pvp">
+                    <h3>👥 Игрок vs Игрок</h3>
+                    <p> Очкошник 1 на 1 давай</p>
+                </div>
+                <div class="mode-card" data-mode="pve">
+                    <h3>🤖 Игрок vs Бот</h3>
+                    <p> ВАЯЯЯ, его можно легко победить, если не сможешь <br> 
+                    то ты вообще лошара</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <h1>
+            <span data-color="x">Крестики</span>-<span data-color="o">Нолики</span>
+        </h1>
+
+        <div id = 'mode'>
+            <label>
+                <input type = 'radio' name = 'mode' value="pvp" checked> Игрок vs Игрок
+            </label>
+            <label>
+                <input type = 'radio' name = 'mode', value = 'pve' checked> Игрок vs бота
+            </label>
+        </div>
+
+        <div id = 'score'>
+            <span class="score-item">
+                <span class="symbol x">X</span>: <span id="score-x">0</span>
+            </span>
+            <span class="score-item">
+                <span class="symbol o">O</span>: <span id="score-o">0</span>
+            </span>
+        </div>
+        
+        <div id="game">
+            <div id="status"> Ходит: <span id="current-player">X</span></div>
+            <div class="board" id = "board">
+            <!-- Клетка доски идет:-->
+                <div class="cell" data-cell-index = "0"></div> 
+                <div class="cell" data-cell-index = "1"></div>
+                <div class="cell" data-cell-index = "2"></div>          
+                <div class="cell" data-cell-index = "3"></div>
+                <div class="cell" data-cell-index = "4"></div>
+                <div class="cell" data-cell-index = "5"></div>
+                <div class="cell" data-cell-index = "6"></div>
+                <div class="cell" data-cell-index = "7"></div>
+                <div class="cell" data-cell-index = "8"></div>
+            </div>
+            <div class="blockWinner" id="blockWinner">
+                <div class="textWin">Победитель: <span id="winner"></span></div>
+            </div>
+             <div class="buttonRestart" id="buttonRestart">Начать заново</div>
+
+              
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
